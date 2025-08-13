@@ -1,0 +1,33 @@
+ .container{
+    width: 100%;
+    height: 80%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: aliceblue;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+   }
+   
+   
+   .btn{
+    background-color: navy;
+    width: 150px;
+    height: 60px;
+    color: white;
+    border-radius: 15px;
+    margin-left: 50px;
+    border: thin solid navy;
+   }
+   @media (max-width:1000px) {
+    .container{
+       flex-direction: column;
+    
+   }
+   .child1{
+    max-width: 65%;
+   }
+   .child2{
+    max-width: 60%;
+   }
+}
